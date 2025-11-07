@@ -1,0 +1,16 @@
+HTTP/1.1 400 Bad Request
+Content-Type: application/problem+json; charset=utf-8
+Date: Thu, 02 Oct 2025 05:40:09 GMT
+Server: Kestrel
+Access-Control-Allow-Credentials: true
+Access-Control-Allow-Origin: http://localhost:5173
+Transfer-Encoding: chunked
+X-Frame-Options: DENY
+X-Content-Type-Options: nosniff
+Referrer-Policy: no-referrer
+Content-Security-Policy: default-src 'self' http://localhost:5173; script-src 'self' 'unsafe-inline' http://localhost:5173; style-src 'self' 'unsafe-inline' http://localhost:5173;
+X-Rate-Limit-Limit: 1m
+X-Rate-Limit-Remaining: 59
+X-Rate-Limit-Reset: 2025-10-02T05:41:10.3780530Z
+
+{"type":"https://tools.ietf.org/html/rfc9110#section-15.5.1","title":"One or more validation errors occurred.","status":400,"errors":{"$":["'\\' is an invalid start of a property name. Expected a '\"'. Path: $ | LineNumber: 0 | BytePositionInLine: 1."],"dto":["The dto field is required."]},"traceId":"00-3b30e446cc4c69f226eca0bd2a4f2673-9ba61a31e4896dff-00"}
